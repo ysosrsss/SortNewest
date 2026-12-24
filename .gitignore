@@ -6,6 +6,7 @@
 !/.gitignore
 !/SortNewest.slnx
 !/SortNewest/
+!/screenshots/
 
 .vs/
 [Bb]in/

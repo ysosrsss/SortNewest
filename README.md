@@ -5,9 +5,9 @@ Makes the Android file picker open with the **newest files first**, so you don't
 **[Download the latest APK](https://github.com/ysosrsss/SortNewest/releases/latest)** (arm64, Android 7.0 or newer)
 
 <p>
-  <img src="docs/sorted-picker.png" width="250" alt="System file picker with the newest files first">
-  <img src="docs/settings.png" width="250" alt="SortNewest settings">
-  <img src="docs/sort-order.png" width="250" alt="Choosing a sort order">
+  <img src="screenshots/sorted-picker.png" width="250" alt="System file picker with the newest files first">
+  <img src="screenshots/settings.png" width="250" alt="SortNewest settings">
+  <img src="screenshots/sort-order.png" width="250" alt="Choosing a sort order">
 </p>
 
 ## What it does
