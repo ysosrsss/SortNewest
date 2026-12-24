@@ -1,29 +1,53 @@
-## SortNewest
-An accessibility watcher that automatically selects a configured **Sort by...** option in the stock Android file picker. **Modified (newest first)** remains the default.
+# SortNewest
 
-Confirmed picker options are file name A–Z/Z–A, type A–Z/Z–A, size smallest/largest first, and modified oldest/newest first.
+Makes the Android file picker open with the **newest files first**, so you don't have to pick *Sort by…* every time.
 
-Sorting is skipped when the picker is opened to save a file.
+**[Download the latest APK](https://github.com/ysosrsss/SortNewest/releases/latest)** (arm64, Android 7.0 or newer)
 
-## Notes 
-- Only tested in English but attempts to use general android translations for automation. (the in app text remains English)
-- Only tested on Pixel 7 emulated and Pixel 8a physical.
-  
-## Usage Instructions
-- Enable Accessibility settings
-- Choose an automatic sort order (or keep the newest-first default)
-- Enable Monitoring
-- Test picker
+## What it does
 
-## Installation instructions [Accessibility options](video in release)
-- Enable developer mode and unknown sources (Google for your model)
-- Install apk by following the prompts (see tutorial)
-- Open app, First press 'open accessibility settings', then attempt to turn on the setting for SortNewest and close the warning.
-- Next on Android, go to Settings-Apps-SortNewest-Hamburger(Three dots)-Allow restricted settings (Note if you did not attempt to turn it on in the previous step this option will not be listed. Repeat previous)
-- Go back to SortNewest-Open accessibility or get there through Android Accessibility settings and open for SortNewest
-- Turn on the first option for accessibility
-- Return to SortNewest and enable monitoring and test 
-<img width="864" height="1735" alt="Screenshot_20261020-120109" src="https://github.com/user-attachments/assets/d7170800-8ee2-492a-b436-c13cfe31f68f" />
+When an app asks you to choose a file or a folder, SortNewest selects your sort order in the system file picker for you.
 
-<img width="864" height="1920" alt="Screenshot_20261106-172818" src="https://github.com/user-attachments/assets/393d3048-94fe-4a4a-8666-0b591f0fb507" />
+| Picker opened to… | What happens |
+|---|---|
+| open a file | sorted |
+| choose a folder | sorted |
+| save a file | left alone |
 
+You can choose any of these orders:
+
+- Modified: newest first (default) or oldest first
+- File name: A to Z or Z to A
+- Type: A to Z or Z to A
+- Size: largest first or smallest first
+
+## Install
+
+1. Install the APK from [Releases](https://github.com/ysosrsss/SortNewest/releases/latest). If you already have dbak91's version, uninstall it first, because this one is signed with a different key.
+2. Open SortNewest and turn on **Picker monitoring**.
+3. Tap **Open Accessibility Settings** and turn on **SortNewest — automatic sorting**.
+4. Go back to the app and tap **Open Test File Picker**. The list should sort itself.
+
+After that it works on its own. You don't need to keep the app open.
+
+## Troubleshooting
+
+**Android won't let me turn on the accessibility service.**
+Try to turn it on once, then go to Settings → Apps → SortNewest → ⋮ → **Allow restricted settings** and try again. The option only appears after the first attempt. The author recorded a [short video](https://github.com/dbak91/SortNewest/releases/download/V1.0/Tutorial_video_restricted_settings.mp4) of it.
+
+**The installer says the update is incompatible.**
+The old version is still installed for another user or profile. Go to Settings → Apps → SortNewest → ⋮ → **Uninstall for all users**, then install again.
+
+**Nothing gets sorted.**
+Check **Last action** at the bottom of the app; it says what happened last. SortNewest only works with the system file picker, not with file managers or pickers built into other apps.
+
+## Privacy
+
+SortNewest needs the accessibility service to tap the sort controls for you. It looks only at the system file picker, has no internet or storage permission, and never reads, opens or changes your files.
+
+## More
+
+- [Technical details and building from source](SortNewest/README.md)
+- [License notice](NOTICE.md)
+
+Based on [SortNewest](https://github.com/dbak91/SortNewest) by dbak91.
