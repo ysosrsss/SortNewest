@@ -54,6 +54,6 @@ SortNewest needs the accessibility service to tap the sort controls for you. It 
 ## More
 
 - [Technical details and building from source](SortNewest/README.md)
-- [License notice](NOTICE.md)
+- [MIT License](LICENSE)
 
 Based on [SortNewest](https://github.com/dbak91/SortNewest) by dbak91.

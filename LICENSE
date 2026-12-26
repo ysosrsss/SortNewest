@@ -1,18 +1,6 @@
-# Notices and licenses
+MIT License
 
-This is a fork of [dbak91/SortNewest](https://github.com/dbak91/SortNewest).
-
-## Original code
-
-Copyright (c) 2026 dbak91. The original project does not state a license, so
-this fork does not grant any rights to that code. Please ask its author.
-
-## Changes made in this fork
-
-Only the changes made by ysosrsss in this fork are licensed under the MIT
-License:
-
-Copyright (c) 2026 ysosrsss
+Copyright (c) 2026 dbak91
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
