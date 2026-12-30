@@ -27,9 +27,11 @@ You can choose any of these orders:
 - Type: A to Z or Z to A
 - Size: largest first or smallest first
 
+**Tapping speed** can be set to Fast (default), Normal or Slow. Pick a slower one if sorting sometimes fails on your phone.
+
 ## Install
 
-1. Install the APK from [Releases](https://github.com/ysosrsss/SortNewest/releases/latest). If you already have dbak91's version, uninstall it first, because this one is signed with a different key.
+1. Install the APK from [Releases](https://github.com/ysosrsss/SortNewest/releases/latest). If you have dbak91's version, uninstall it first. From v2.3 it installs as a separate app, and two copies would tap the picker at the same time.
 2. Open SortNewest and turn on **Picker monitoring**.
 3. Tap **Open Accessibility Settings** and turn on **SortNewest — automatic sorting**.
 4. Go back to the app and tap **Open Test File Picker**. The list should sort itself.
